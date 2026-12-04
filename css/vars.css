@@ -1,0 +1,40 @@
+:root {
+  /* ── Layout ── */
+  --page-max-width:    960px;
+
+  /* ── Color Palette: Off-white pink with progressive nesting depth ──
+     Each nested layer is systematically darker and more saturated. */
+  --bg-page:           #fcf7f8; /* Base page off-white with delicate pink undertone */
+  --bg-section:        #f4e8eb; /* Layer 1: Section container */
+  --bg-field:          #ebd6da; /* Layer 2: Question container */
+  --bg-input:          #e0c2c8; /* Layer 3: Controls and inputs */
+  --border-control:    #d0a6af; /* Resting border for unselected inputs */
+
+  /* ── Text Hierarchy ── */
+  --text-primary:      #2d171b; /* High-contrast deep plum/espresso */
+  --text-secondary:    #5e3840; /* Section headers and labels */
+  --text-hint:         #855861; /* Quieter hint and optional indicators */
+
+  /* ── Interactive Accent: Bright restrained pink/crimson ── */
+  --accent:            #e61e50; /* Bright accent for controls and primary action */
+  --accent-hover:      #cf1342;
+  --accent-active:     #b30b35;
+  --accent-text:       #ffffff;
+
+  /* ── Concentric Border Radii (Powers of 2) ── */
+  --radius-lg:         8px;  /* Outer section containers */
+  --radius-md:         4px;  /* Nested question containers & buttons */
+  --radius-sm:         2px;  /* Inputs, checkboxes */
+
+  /* ── Spacing Scale (Strict Powers of 2) ── */
+  --space-2:           2px;
+  --space-4:           4px;
+  --space-8:           8px;
+  --space-16:          16px;
+  --space-32:          32px;
+  --space-64:          64px;
+
+  /* ── Typography ── */
+  --font-heading:      "Futura Now Headline Bold", Futura, "Century Gothic", "Arial Black", sans-serif;
+  --font-body:         "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
