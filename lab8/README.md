@@ -17,7 +17,7 @@
 ## Запуск
 
 ```
-PHP_CLI_SERVER_WORKERS=4 php -S localhost:8000
+php -S localhost:8000
 ```
 
 Потім відкрити `http://localhost:8000`.
