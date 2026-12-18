@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Таблиця Harry Potter API</title>
+  <link rel="stylesheet" href="css/main.css?v=5">
+  <link rel="stylesheet" href="css/lab7.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="index.php">Анкета</a>
+    <a href="jokes.html">Жарти</a>
+    <a href="hp.html" aria-current="page">Таблиця Harry Potter API</a>
+    <a href="people.php">Студенти і викладачі</a>
+    <a href="preview.php">Відповіді анкет</a>
+  </nav>
+
+  <header class="page-header">
+    <h1>Персонажі Гоґвортсу</h1>
+    <p>Дані завантажуються за допомогою jQuery з hp-api.onrender.com. У таблиці 10 випадкових персонажів, які належать до одного з гуртожитків.</p>
+  </header>
+
+  <main class="page-content">
+    <div class="toolbar">
+      <button type="button" id="refresh" class="btn">Оновити дані</button>
+      <button type="button" class="btn btn--secondary sort-button" data-sort="name">Сортувати за іменем</button>
+      <button type="button" class="btn btn--secondary sort-button" data-sort="house">Сортувати за гуртожитком</button>
+      <span id="status" class="status" aria-live="polite"></span>
+    </div>
+
+    <section class="survey-section table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th scope="col">№</th>
+            <th scope="col">Ім’я (name)</th>
+            <th scope="col">Гуртожиток (house)</th>
+            <th scope="col">Вид</th>
+            <th scope="col">Роль у Гоґвортсі</th>
+            <th scope="col">Актор</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/hp.js"></script>
+</body>
+</html>

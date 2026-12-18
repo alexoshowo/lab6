@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Випадковий жарт</title>
+  <link rel="stylesheet" href="css/main.css?v=5">
+  <link rel="stylesheet" href="css/lab7.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="index.php">Анкета</a>
+    <a href="jokes.html" aria-current="page">Жарти</a>
+    <a href="hp.html">Таблиця Harry Potter API</a>
+    <a href="people.php">Студенти і викладачі</a>
+    <a href="preview.php">Відповіді анкет</a>
+  </nav>
+
+  <header class="page-header">
+    <h1>Випадковий жарт</h1>
+    <p>Жарти завантажуються з файлу jokes.txt за допомогою XMLHttpRequest.</p>
+  </header>
+
+  <main class="page-content">
+    <section class="survey-section">
+      <p id="joke" class="joke" aria-live="polite">Завантаження…</p>
+      <p id="joke-info" class="joke-info"></p>
+    </section>
+
+    <div class="toolbar">
+      <button type="button" id="next-joke" class="btn">Інший жарт</button>
+    </div>
+  </main>
+
+  <script src="js/jokes.js"></script>
+</body>
+</html>

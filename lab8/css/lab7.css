@@ -1,0 +1,182 @@
+/* ЛР7: стилі для навігації, сторінки жартів, таблиці та повідомлень форми.
+   Кольори, відступи й шрифти беруться зі змінних vars.css (ЛР6). */
+
+/* ── Навігація ── */
+.site-nav {
+  max-width: var(--page-max-width);
+  margin: 0 auto var(--space-16);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.site-nav a {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text-secondary);
+  background-color: var(--bg-section);
+  border-radius: var(--radius-md);
+  padding: var(--space-8) var(--space-16);
+}
+
+.site-nav a:hover {
+  background-color: var(--bg-field);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent-text);
+  background-color: var(--accent);
+}
+
+.page-content {
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+}
+
+/* ── Кнопки ── */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+  margin: var(--space-8) 0;
+}
+
+.btn {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  background-color: var(--accent);
+  border-radius: var(--radius-md);
+  padding: var(--space-8) var(--space-16);
+  cursor: pointer;
+}
+
+.btn:hover { background-color: var(--accent-hover); }
+.btn:active { background-color: var(--accent-active); }
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.btn--secondary {
+  color: var(--text-primary);
+  background-color: var(--bg-field);
+}
+
+.btn--secondary:hover { background-color: var(--bg-input); }
+
+.btn--secondary.is-active {
+  color: var(--accent-text);
+  background-color: var(--text-secondary);
+}
+
+.status {
+  font-size: 12px;
+  color: var(--text-hint);
+}
+
+/* ── Жарти ── */
+.joke {
+  font-size: 18px;
+  line-height: 1.5;
+  min-height: 3em;
+}
+
+.joke-info {
+  margin-top: var(--space-8);
+  font-size: 11px;
+  color: var(--text-hint);
+}
+
+/* ── Таблиця ── */
+.table-wrap {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.data-table th,
+.data-table td {
+  text-align: left;
+  vertical-align: middle;
+  padding: var(--space-8);
+  border-bottom: 1px solid var(--bg-input);
+}
+
+.data-table th {
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--bg-field);
+}
+
+.data-table td.secondary {
+  color: var(--text-secondary);
+}
+
+.data-table a {
+  color: var(--accent);
+}
+
+.swatch {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: var(--space-8);
+  vertical-align: middle;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-control);
+}
+
+/* ── Повідомлення форми (AJAX) ── */
+.form-result {
+  margin-top: var(--space-16);
+  padding: var(--space-16);
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--accent);
+  background-color: var(--bg-section);
+}
+
+.form-result h2 {
+  font-size: 15px;
+  margin-bottom: var(--space-4);
+}
+
+.form-result ul {
+  padding-left: var(--space-16);
+}
+
+.form-result--ok {
+  border-left-color: #2e8b57;
+}
+
+/* ── ЛР8: відповіді анкет у таблиці preview.php ── */
+.data-table--top td { vertical-align: top; }
+
+.answers {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px var(--space-8);
+  margin: 0;
+}
+
+.answers dt {
+  color: var(--text-secondary);
+}
+
+.answers dd {
+  margin: 0;
+}
